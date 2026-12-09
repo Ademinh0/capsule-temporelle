@@ -400,6 +400,11 @@ section {
 }
 
 // ----- Détail -----
+// Pages capsule-scellee.html et capsule-ouverte.html.
+// .capsule-detail est commun aux deux états. L'état se règle avec une classe en plus dans le HTML :
+//   capsule-detail--sealed  (scellée)  ->  le bloc .vault s'affiche, le message est absent
+//   capsule-detail--opened  (ouverte)  ->  le bloc .letter s'affiche avec le message
+// La couleur du thème vient de la classe theme--xxx qui définit la variable --theme.
 .capsule-detail {
   max-width: 45rem;
   padding-bottom: 2rem;
@@ -427,6 +432,7 @@ section {
   }
 }
 
+// État SCELLÉE : même fond sombre que la carte scellée du mur ($color-sealed)
 .vault {
   padding: 1rem;
   background: $color-sealed;
@@ -437,6 +443,7 @@ section {
   }
 }
 
+// État OUVERTE : fond blanc, bord gauche coloré avec la couleur du thème (var(--theme))
 .letter {
   padding: 1rem;
   border: 1px solid $color-border;

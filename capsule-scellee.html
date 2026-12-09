@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Le dernier jour du lycée (scellée) — La Capsule temporelle</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap">
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -28,16 +28,49 @@
 
   <main>
     <div class="container">
+      <!-- Lien pour revenir à la liste de toutes les capsules -->
       <a class="link-back" href="mur.html">← Retour au mur</a>
+
+      <!--
+        PAGE DÉTAIL - ÉTAT "SCELLÉE"
+        C'est le modèle de la page d'une capsule dont la date d'ouverture n'est pas encore arrivée.
+        Les données sont écrites en dur : ici c'est toujours la capsule "Le dernier jour du lycée".
+        Demain (JavaScript), cette même page affichera la capsule choisie sur le mur.
+
+        Les 3 classes de la balise <article> :
+        - capsule-detail           : mise en page commune aux pages détail (largeur max, espacements)
+        - capsule-detail--sealed   : l'ÉTAT. Pour l'état ouvert, on met capsule-detail--opened
+        - theme--souvenir          : le THÈME. Il donne la couleur via la variable CSS --theme
+                                     (theme--objectif, theme--humour ou theme--defi pour les autres)
+      -->
       <article class="capsule-detail capsule-detail--sealed theme--souvenir">
+
+        <!-- Statut (Scellée) et thème (Souvenir) : le thème est coloré grâce à theme--souvenir -->
         <p><span class="capsule__status">Scellée</span> · <span class="theme-badge">Souvenir</span></p>
+
+        <!-- Titre de la capsule : un seul h1 par page -->
         <h1>Le dernier jour du lycée</h1>
+
+        <!--
+          Les informations de la capsule dans une liste de description (dl > dt = nom, dd = valeur).
+          La balise <time datetime="AAAA-MM-JJ"> contient la date au format "machine" (pour le code)
+          et le texte visible est le format "lisible" pour l'utilisateur.
+        -->
         <dl class="capsule-detail__meta">
           <div><dt>Auteur</dt><dd class="capsule__author">Camille</dd></div>
           <div><dt>Destinataire</dt><dd class="capsule__recipient">Léa</dd></div>
           <div><dt>Date de création</dt><dd><time datetime="2026-06-21">21 juin 2026</time></dd></div>
+          <!-- Libellé "Date d'ouverture" (futur) : dans la version ouverte, c'est "Ouverte le" (passé) -->
           <div><dt>Date d'ouverture</dt><dd><time datetime="2027-06-21">21 juin 2027</time></dd></div>
         </dl>
+
+        <!--
+          Bloc spécifique à l'état SCELLÉE (classe vault = le "coffre").
+          IMPORTANT : le message n'est PAS dans le HTML, il n'est pas simplement caché :
+          personne ne peut donc le lire en inspectant la page. On affiche seulement le temps restant.
+          Le "194 jours" est écrit à la main (calculé depuis le 9 décembre 2026) :
+          il ne se met pas à jour tout seul, ce sera le rôle du JavaScript.
+        -->
         <section class="vault">
           <h2>Cette capsule est scellée</h2>
           <p>Temps restant : <strong class="capsule__countdown">194 jours</strong></p>
