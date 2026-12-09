@@ -1,0 +1,20 @@
+$color-text: #222;
+$color-bg: #f4f4f4;
+$color-main: #2b2d42;
+$color-border: #ccc;
+$color-sealed: #3a3a3a;
+$color-accent: #f2b84b;
+
+$font: "Poppins", Arial, Helvetica, sans-serif;
+$radius: 8px;
+
+// une couleur par thème d'une capsule
+$themes: (
+  souvenir: #b45309,
+  objectif: #15803d,
+  humour: #be185d,
+  defi: #6d28d9,
+);
+
+$tablet: 768px;
+$desktop: 1024px;

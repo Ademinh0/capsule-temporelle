@@ -1,0 +1,114 @@
+@use "variables" as *;
+
+// ----- Header -----
+.site-header {
+  padding: 1rem 0;
+  border-bottom: 4px solid $color-accent;
+  background: $color-main;
+  color: #fff;
+
+  &__inner {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  &__brand {
+    display: flex;
+    flex-direction: column;
+    font-size: 1.25rem;
+    font-weight: 600;
+    line-height: 1.2;
+    color: #fff;
+    text-decoration: none;
+  }
+
+  &__tagline {
+    font-size: 0.8rem;
+    font-weight: 400;
+    color: $color-accent;
+  }
+
+  @media (min-width: $tablet) {
+    &__inner {
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+    }
+  }
+}
+
+.site-nav {
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  a {
+    color: #fff;
+    text-decoration: none;
+
+    &[aria-current="page"] {
+      text-decoration: underline;
+    }
+  }
+
+  .button {
+    padding: 0.4rem 1rem;
+    color: $color-main;
+  }
+}
+
+// ----- Footer -----
+.site-footer {
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 4px solid $color-accent;
+  background: $color-main;
+  color: #fff;
+  font-size: 0.9rem;
+
+  p {
+    margin: 0 0 0.5rem;
+  }
+
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    margin-bottom: 0.25rem;
+  }
+
+  a {
+    color: #fff;
+  }
+
+  &__grid {
+    display: grid;
+    gap: 1.5rem;
+
+    @media (min-width: $tablet) {
+      grid-template-columns: 2fr 1fr 1fr;
+    }
+  }
+
+  &__title {
+    font-weight: 600;
+    color: $color-accent;
+  }
+
+  &__bottom {
+    margin: 2rem 0 0;
+    padding: 1rem 0;
+    border-top: 1px solid rgba(#fff, 0.25);
+    font-size: 0.8rem;
+  }
+}

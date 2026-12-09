@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sceller une capsule — La Capsule temporelle</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-header__brand" href="index.html">
+        Capsule temporelle
+        <span class="site-header__tagline">Écris aujourd'hui, ouvre demain</span>
+      </a>
+      <nav class="site-nav" aria-label="Navigation principale">
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="mur.html">Le mur</a></li>
+          <li><a class="button button--light" href="creer.html" aria-current="page">Sceller une capsule</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="container">
+        <h1>Sceller une capsule</h1>
+        <p>Écris ton message, choisis son destinataire et la date à laquelle il pourra être lu.</p>
+
+        <form class="form" action="#" method="post">
+          <div class="form__field">
+            <label for="titre">Titre</label>
+            <input type="text" id="titre" name="titre" required>
+          </div>
+
+          <div class="form__field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required></textarea>
+            <p class="form__hint">Il restera caché jusqu'à la date d'ouverture.</p>
+          </div>
+
+          <div class="form__row">
+            <div class="form__field">
+              <label for="auteur">Auteur (prénom ou pseudo)</label>
+              <input type="text" id="auteur" name="auteur" required>
+            </div>
+            <div class="form__field">
+              <label for="destinataire">Destinataire</label>
+              <input type="text" id="destinataire" name="destinataire" required>
+            </div>
+          </div>
+
+          <fieldset>
+            <legend>Thème</legend>
+            <div class="theme-option theme--souvenir">
+              <input type="radio" id="theme-souvenir" name="theme" value="souvenir" required>
+              <label for="theme-souvenir">Souvenir</label>
+            </div>
+            <div class="theme-option theme--objectif">
+              <input type="radio" id="theme-objectif" name="theme" value="objectif">
+              <label for="theme-objectif">Objectif</label>
+            </div>
+            <div class="theme-option theme--humour">
+              <input type="radio" id="theme-humour" name="theme" value="humour">
+              <label for="theme-humour">Humour</label>
+            </div>
+            <div class="theme-option theme--defi">
+              <input type="radio" id="theme-defi" name="theme" value="defi">
+              <label for="theme-defi">Défi</label>
+            </div>
+          </fieldset>
+
+          <div class="form__row">
+            <div class="form__field">
+              <label for="date-creation">Date de création</label>
+              <input type="date" id="date-creation" name="date_creation" value="2026-12-09" readonly>
+            </div>
+            <div class="form__field">
+              <label for="date-ouverture">Date d'ouverture</label>
+              <input type="date" id="date-ouverture" name="date_ouverture" min="2026-12-10" required>
+            </div>
+          </div>
+
+          <button class="button" type="submit">Sceller la capsule</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div>
+        <p class="site-footer__title">Capsule temporelle</p>
+        <p>Écris un message à quelqu'un et choisis la date à laquelle il pourra l'ouvrir.</p>
+      </div>
+      <nav aria-label="Pied de page">
+        <p class="site-footer__title">Navigation</p>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="mur.html">Le mur</a></li>
+          <li><a href="creer.html">Sceller une capsule</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p class="site-footer__title">Les thèmes</p>
+        <ul>
+          <li>Souvenir</li>
+          <li>Objectif</li>
+          <li>Humour</li>
+          <li>Défi</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container">
+      <p class="site-footer__bottom">© 2026 La Capsule temporelle · Projet pédagogique, données fictives</p>
+    </div>
+  </footer>
+</body>
+</html>

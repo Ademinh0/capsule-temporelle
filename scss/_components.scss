@@ -1,0 +1,173 @@
+@use "variables" as *;
+
+// ----- Bouton -----
+.button {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  border: 2px solid $color-main;
+  border-radius: $radius;
+  background: $color-main;
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+
+  &--outline {
+    background: transparent;
+    color: $color-main;
+  }
+
+  &--light {
+    border-color: #fff;
+    background: #fff;
+    color: $color-main;
+  }
+}
+
+.link-back {
+  display: inline-block;
+  margin: 1rem 0;
+}
+
+// ----- Badge du thème -----
+.theme-badge {
+  display: inline-block;
+  padding: 0.1rem 0.6rem;
+  border-radius: 4px;
+  background: var(--theme);
+  color: #fff;
+  font-size: 0.85rem;
+}
+
+// ----- Capsule (carte) -----
+.capsule {
+  padding: 1rem;
+  border: 1px solid $color-border;
+  border-left: 6px solid var(--theme);
+  background: #fff;
+
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.5rem;
+  }
+
+  &__status {
+    font-size: 0.8rem;
+    font-weight: bold;
+    text-transform: uppercase;
+  }
+
+  &__title {
+    font-size: 1.2rem;
+
+    a {
+      color: inherit;
+    }
+  }
+
+  &__meta {
+    display: flex;
+    gap: 2rem;
+    margin: 0 0 1rem;
+
+    dt {
+      font-size: 0.8rem;
+    }
+
+    dd {
+      margin: 0;
+      font-weight: bold;
+    }
+  }
+
+  &__message {
+    margin: 0 0 1rem;
+    font-style: italic;
+
+    p {
+      margin: 0;
+    }
+  }
+
+  &__footer {
+    margin: 0;
+    font-size: 0.9rem;
+  }
+
+  // capsule scellée : fond sombre, le message n'est pas affiché
+  &--sealed {
+    background: $color-sealed;
+    border-color: $color-sealed;
+    border-left-color: var(--theme);
+    color: #fff;
+  }
+}
+
+// ----- Formulaire -----
+.form {
+  max-width: 40rem;
+  padding: 1rem;
+  border: 1px solid $color-border;
+  background: #fff;
+
+  &__field {
+    margin-bottom: 1rem;
+  }
+
+  label,
+  legend {
+    display: block;
+    margin-bottom: 0.25rem;
+    font-weight: bold;
+  }
+
+  input[type="text"],
+  input[type="date"],
+  textarea {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid #888;
+    font: inherit;
+  }
+
+  textarea {
+    min-height: 8rem;
+  }
+
+  input[readonly] {
+    background: #eee;
+  }
+
+  fieldset {
+    margin: 0 0 1rem;
+    padding: 0;
+    border: 0;
+  }
+
+  &__hint {
+    margin: 0.25rem 0 0;
+    font-size: 0.85rem;
+  }
+
+  @media (min-width: $tablet) {
+    &__row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+  }
+}
+
+.theme-option {
+  display: inline-block;
+  margin-right: 1rem;
+
+  label {
+    display: inline;
+    margin-left: 0.25rem;
+    color: var(--theme);
+  }
+}
