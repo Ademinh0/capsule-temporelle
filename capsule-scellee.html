@@ -32,16 +32,14 @@
       <a class="link-back" href="mur.html">← Retour au mur</a>
 
       <!--
-        PAGE DÉTAIL - ÉTAT "SCELLÉE"
-        C'est le modèle de la page d'une capsule dont la date d'ouverture n'est pas encore arrivée.
-        Les données sont écrites en dur : ici c'est toujours la capsule "Le dernier jour du lycée".
-        Demain (JavaScript), cette même page affichera la capsule choisie sur le mur.
+        PAGE DÉTAIL - CAPSULE SCELLÉE
+        Cette page affiche une capsule dont la date d'ouverture n'est pas encore arrivée.
+        Ici, les données sont écrites directement dans le HTML.
 
-        Les 3 classes de la balise <article> :
-        - capsule-detail           : mise en page commune aux pages détail (largeur max, espacements)
-        - capsule-detail--sealed   : l'ÉTAT. Pour l'état ouvert, on met capsule-detail--opened
-        - theme--souvenir          : le THÈME. Il donne la couleur via la variable CSS --theme
-                                     (theme--objectif, theme--humour ou theme--defi pour les autres)
+        Classes de l'article :
+        - capsule-detail : mise en page de la page
+        - capsule-detail--sealed : état scellé
+        - theme--souvenir : couleur du thème
       -->
       <article class="capsule-detail capsule-detail--sealed theme--souvenir">
 
@@ -65,11 +63,9 @@
         </dl>
 
         <!--
-          Bloc spécifique à l'état SCELLÉE (classe vault = le "coffre").
-          IMPORTANT : le message n'est PAS dans le HTML, il n'est pas simplement caché :
-          personne ne peut donc le lire en inspectant la page. On affiche seulement le temps restant.
-          Le "194 jours" est écrit à la main (calculé depuis le 9 décembre 2026) :
-          il ne se met pas à jour tout seul, ce sera le rôle du JavaScript.
+          Bloc réservé aux capsules scellées.
+          Le message n'est pas ajouté au HTML : il reste inaccessible jusqu'à l'ouverture.
+          Le nombre de jours est écrit directement ici et sera calculé avec JavaScript plus tard.
         -->
         <section class="vault">
           <h2>Cette capsule est scellée</h2>

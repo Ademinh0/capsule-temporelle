@@ -32,23 +32,21 @@
       <a class="link-back" href="mur.html">← Retour au mur</a>
 
       <!--
-        PAGE DÉTAIL - ÉTAT "OUVERTE"
-        C'est le modèle de la page d'une capsule dont la date d'ouverture est passée : le message est lisible.
-        Les données sont écrites en dur : ici c'est toujours la capsule "Le vieux vélo bleu".
-        Demain (JavaScript), cette même page affichera la capsule choisie sur le mur.
+        PAGE DÉTAIL - CAPSULE OUVERTE
+        Cette page affiche une capsule dont la date d'ouverture est passée.
+        Ici, les données sont écrites directement dans le HTML.
 
-        Les 3 classes de la balise <article> :
-        - capsule-detail           : mise en page commune aux pages détail (largeur max, espacements)
-        - capsule-detail--opened   : l'ÉTAT. Pour l'état scellé, on met capsule-detail--sealed
-        - theme--souvenir          : le THÈME. Il donne la couleur via la variable CSS --theme
-                                     (theme--objectif, theme--humour ou theme--defi pour les autres)
+        Classes de l'article :
+        - capsule-detail : mise en page de la page
+        - capsule-detail--opened : état ouvert
+        - theme--souvenir : couleur du thème
       -->
       <article class="capsule-detail capsule-detail--opened theme--souvenir">
 
         <!-- Statut (Ouverte) et thème (Souvenir) : le thème est coloré grâce à theme--souvenir -->
         <p><span class="capsule__status">Ouverte</span> · <span class="theme-badge">Souvenir</span></p>
 
-        <!-- Titre de la capsule : un seul h1 par page -->
+       
         <h1>Le vieux vélo bleu</h1>
 
         <!--
