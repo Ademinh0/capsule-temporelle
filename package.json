@@ -1,12 +1,11 @@
 {
   "name": "capsule-temporelle",
-  "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "sass scss/main.scss css/main.css --no-source-map",
-    "watch": "sass --watch scss/main.scss css/main.css --watch"
+    "css": "sass scss/style.scss css/style.css --no-source-map",
+    "watch": "sass --watch scss/style.scss css/style.css --no-source-map"
   },
   "devDependencies": {
-    "sass": "^1.109.0"
+    "sass": "^1.80.0"
   }
 }

@@ -1,0 +1,445 @@
+@use "variables" as *;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+  font-family: $font;
+  line-height: 1.5;
+  color: $color-text;
+  background: $color-bg;
+}
+
+main {
+  flex: 1;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0 0 0.5rem;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 2rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+h3 {
+  font-size: 1.2rem;
+}
+
+p {
+  margin: 0 0 1rem;
+}
+
+a {
+  color: $color-main;
+}
+
+.container {
+  max-width: 70rem;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+section {
+  padding: 2rem 0;
+}
+
+// Une classe par thème : theme--souvenir, theme--objectif, theme--humour, theme--defi
+@each $name, $color in $themes {
+  .theme--#{$name} {
+    --theme: #{$color};
+  }
+}
+
+// ----- Header -----
+.site-header {
+  padding: 1rem 0;
+  border-bottom: 4px solid $color-accent;
+  background: $color-main;
+  color: #fff;
+
+  &__inner {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  &__brand {
+    display: flex;
+    flex-direction: column;
+    font-size: 1.25rem;
+    font-weight: 600;
+    line-height: 1.2;
+    color: #fff;
+    text-decoration: none;
+  }
+
+  &__tagline {
+    font-size: 0.8rem;
+    font-weight: 400;
+    color: $color-accent;
+  }
+
+  @media (min-width: $tablet) {
+    &__inner {
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+    }
+  }
+}
+
+.site-nav {
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  a {
+    color: #fff;
+    text-decoration: none;
+
+    &[aria-current="page"] {
+      text-decoration: underline;
+    }
+  }
+
+  .button {
+    padding: 0.4rem 1rem;
+    color: $color-main;
+  }
+}
+
+// ----- Footer -----
+.site-footer {
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 4px solid $color-accent;
+  background: $color-main;
+  color: #fff;
+  font-size: 0.9rem;
+
+  p {
+    margin: 0 0 0.5rem;
+  }
+
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    margin-bottom: 0.25rem;
+  }
+
+  a {
+    color: #fff;
+  }
+
+  &__grid {
+    display: grid;
+    gap: 1.5rem;
+
+    @media (min-width: $tablet) {
+      grid-template-columns: 2fr 1fr 1fr;
+    }
+  }
+
+  &__title {
+    font-weight: 600;
+    color: $color-accent;
+  }
+
+  &__bottom {
+    margin: 2rem 0 0;
+    padding: 1rem 0;
+    border-top: 1px solid rgba(#fff, 0.25);
+    font-size: 0.8rem;
+  }
+}
+
+// ----- Bouton -----
+.button {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  border: 2px solid $color-main;
+  border-radius: $radius;
+  background: $color-main;
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+
+  &--outline {
+    background: transparent;
+    color: $color-main;
+  }
+
+  &--light {
+    border-color: #fff;
+    background: #fff;
+    color: $color-main;
+  }
+}
+
+.link-back {
+  display: inline-block;
+  margin: 1rem 0;
+}
+
+// ----- Badge du thème -----
+.theme-badge {
+  display: inline-block;
+  padding: 0.1rem 0.6rem;
+  border-radius: 4px;
+  background: var(--theme);
+  color: #fff;
+  font-size: 0.85rem;
+}
+
+// ----- Capsule (carte) -----
+.capsule {
+  padding: 1rem;
+  border: 1px solid $color-border;
+  border-left: 6px solid var(--theme);
+  background: #fff;
+
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.5rem;
+  }
+
+  &__status {
+    font-size: 0.8rem;
+    font-weight: bold;
+    text-transform: uppercase;
+  }
+
+  &__title {
+    font-size: 1.2rem;
+
+    a {
+      color: inherit;
+    }
+  }
+
+  &__meta {
+    display: flex;
+    gap: 2rem;
+    margin: 0 0 1rem;
+
+    dt {
+      font-size: 0.8rem;
+    }
+
+    dd {
+      margin: 0;
+      font-weight: bold;
+    }
+  }
+
+  &__message {
+    margin: 0 0 1rem;
+    font-style: italic;
+
+    p {
+      margin: 0;
+    }
+  }
+
+  &__footer {
+    margin: 0;
+    font-size: 0.9rem;
+  }
+
+  // capsule scellée : fond sombre, le message n'est pas affiché
+  &--sealed {
+    background: $color-sealed;
+    border-color: $color-sealed;
+    border-left-color: var(--theme);
+    color: #fff;
+  }
+}
+
+// ----- Formulaire -----
+.form {
+  max-width: 40rem;
+  padding: 1rem;
+  border: 1px solid $color-border;
+  background: #fff;
+
+  &__field {
+    margin-bottom: 1rem;
+  }
+
+  label,
+  legend {
+    display: block;
+    margin-bottom: 0.25rem;
+    font-weight: bold;
+  }
+
+  input[type="text"],
+  input[type="date"],
+  textarea {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid #888;
+    font: inherit;
+  }
+
+  textarea {
+    min-height: 8rem;
+  }
+
+  input[readonly] {
+    background: #eee;
+  }
+
+  fieldset {
+    margin: 0 0 1rem;
+    padding: 0;
+    border: 0;
+  }
+
+  &__hint {
+    margin: 0.25rem 0 0;
+    font-size: 0.85rem;
+  }
+
+  @media (min-width: $tablet) {
+    &__row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+  }
+}
+
+.theme-option {
+  display: inline-block;
+  margin-right: 1rem;
+
+  label {
+    display: inline;
+    margin-left: 0.25rem;
+    color: var(--theme);
+  }
+}
+
+// ----- Accueil -----
+.hero {
+  padding: 2rem 0;
+  border-bottom: 1px solid $color-border;
+  background: #fff;
+
+  h1 {
+    font-size: 2.2rem;
+  }
+
+  p {
+    max-width: 40rem;
+  }
+
+  .button {
+    margin: 0 0.5rem 0.5rem 0;
+  }
+}
+
+.steps,
+.capsule-grid {
+  display: grid;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.steps {
+  @media (min-width: $tablet) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  li {
+    padding: 1rem;
+    border: 1px solid $color-border;
+    background: #fff;
+  }
+}
+
+// ----- Mur -----
+.capsule-grid {
+  @media (min-width: $tablet) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (min-width: $desktop) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+// ----- Détail -----
+.capsule-detail {
+  max-width: 45rem;
+  padding-bottom: 2rem;
+
+  &__meta {
+    display: grid;
+    gap: 0.5rem 2rem;
+    margin: 1rem 0;
+    padding: 1rem;
+    border: 1px solid $color-border;
+    background: #fff;
+
+    @media (min-width: $tablet) {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    dt {
+      font-size: 0.8rem;
+    }
+
+    dd {
+      margin: 0;
+      font-weight: bold;
+    }
+  }
+}
+
+.vault {
+  padding: 1rem;
+  background: $color-sealed;
+  color: #fff;
+
+  p:last-child {
+    margin: 0;
+  }
+}
+
+.letter {
+  padding: 1rem;
+  border: 1px solid $color-border;
+  border-left: 6px solid var(--theme);
+  background: #fff;
+}
