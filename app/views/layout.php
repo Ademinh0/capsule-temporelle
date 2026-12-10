@@ -11,7 +11,6 @@
     <div class="conteneur">
       <a class="logo" href="index.php">
         Capsule temporelle
-        <span>Écris aujourd'hui, ouvre plus tard</span>
       </a>
       <nav>
         <ul>
