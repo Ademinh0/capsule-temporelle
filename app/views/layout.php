@@ -32,23 +32,6 @@
         <p class="titre">Capsule temporelle</p>
         <p>Écris un message à quelqu'un et choisis la date à laquelle il pourra l'ouvrir.</p>
       </div>
-      <nav class="footer-nav">
-        <p class="titre">Navigation</p>
-        <ul>
-          <li><a href="index.php">Accueil</a></li>
-          <li><a href="index.php?page=mur">Le mur</a></li>
-          <li><a href="index.php?page=creer">Sceller une capsule</a></li>
-        </ul>
-      </nav>
-      <div>
-        <p class="titre">Les thèmes</p>
-        <ul>
-          <li>Souvenir</li>
-          <li>Objectif</li>
-          <li>Humour</li>
-          <li>Défi</li>
-        </ul>
-      </div>
     </div>
     <div class="conteneur">
       <p class="copyright">© 2026 La Capsule temporelle · Projet pédagogique, données fictives</p>

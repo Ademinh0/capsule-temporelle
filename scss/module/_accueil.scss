@@ -2,6 +2,22 @@
 @use "../base/variables" as *;
 
 // ----- Accueil -----
+// sur l'accueil, les deux blocs se partagent la place libre à parts égales
+main:has(.accueil) {
+  display: flex;
+  flex-direction: column;
+
+  section {
+    flex-grow: 1;
+    display: flex;
+    align-items: center; // le contenu reste au milieu de son bloc
+  }
+
+  .conteneur {
+    width: 100%;
+  }
+}
+
 .accueil {
   border-bottom: $cadre;
   background: $blanc;

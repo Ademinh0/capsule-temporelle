@@ -255,6 +255,19 @@ form fieldset {
   font-size: 0.8rem;
 }
 
+main:has(.accueil) {
+  display: flex;
+  flex-direction: column;
+}
+main:has(.accueil) section {
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
+}
+main:has(.accueil) .conteneur {
+  width: 100%;
+}
+
 .accueil {
   border-bottom: 1px solid #ccc;
   background: #fff;
