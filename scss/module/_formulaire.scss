@@ -1,5 +1,5 @@
 // SMACSS Module : champs et boutons radio
-@use "../variables" as *;
+@use "../base/variables" as *;
 
 // ----- Formulaire -----
 .champ {
@@ -24,4 +24,9 @@
     margin-left: $espace-xs;
     color: var(--theme);
   }
+}
+
+// filtres du mur
+.filtres {
+  margin-bottom: $espace-m;
 }

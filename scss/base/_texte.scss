@@ -1,4 +1,4 @@
-@use "../variables" as *;
+@use "../base/variables" as *;
 
 h1,
 h2,
@@ -38,5 +38,6 @@ blockquote {
 
   p {
     margin: 0;
+    white-space: pre-line; // garde les retours à la ligne du message
   }
 }

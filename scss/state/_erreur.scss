@@ -1,0 +1,7 @@
+// SMACSS State : le formulaire contient des erreurs
+@use "../base/variables" as *;
+
+.erreur {
+  color: $erreur;
+  font-weight: $gras;
+}

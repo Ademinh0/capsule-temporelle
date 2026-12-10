@@ -1,5 +1,5 @@
 // SMACSS Base : balises du formulaire
-@use "../variables" as *;
+@use "../base/variables" as *;
 
 // ----- Formulaire -----
 form {
@@ -17,7 +17,8 @@ form {
 
   input[type="text"],
   input[type="date"],
-  textarea {
+  textarea,
+  select {
     width: 100%;
     padding: $espace-s;
     border: $cadre-champ;

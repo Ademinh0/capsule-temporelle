@@ -54,6 +54,7 @@ blockquote {
 }
 blockquote p {
   margin: 0;
+  white-space: pre-line;
 }
 
 form {
@@ -70,7 +71,8 @@ form legend {
 }
 form input[type=text],
 form input[type=date],
-form textarea {
+form textarea,
+form select {
   width: 100%;
   padding: 0.5rem;
   border: 1px solid #888;
@@ -166,7 +168,10 @@ form fieldset {
   }
 }
 
-.detail_souvenir {
+.detail_souvenir,
+.detail_objectif,
+.detail_humour,
+.detail_defi {
   max-width: 45rem;
   padding-bottom: 2rem;
 }
@@ -345,6 +350,10 @@ form fieldset {
   color: var(--theme);
 }
 
+.filtres {
+  margin-bottom: 1rem;
+}
+
 .retour {
   display: inline-block;
   margin: 1rem 0;
@@ -401,6 +410,11 @@ form fieldset {
   color: #fff;
 }
 
+.erreur {
+  color: #b91c1c;
+  font-weight: bold;
+}
+
 .carte_souvenir,
 .carte_scellee_souvenir,
 .choix_souvenir,
@@ -410,19 +424,22 @@ form fieldset {
 
 .carte_objectif,
 .carte_scellee_objectif,
-.choix_objectif {
+.choix_objectif,
+.detail_objectif {
   --theme: #15803d;
 }
 
 .carte_humour,
 .carte_scellee_humour,
-.choix_humour {
+.choix_humour,
+.detail_humour {
   --theme: #be185d;
 }
 
 .carte_defi,
 .carte_scellee_defi,
-.choix_defi {
+.choix_defi,
+.detail_defi {
   --theme: #6d28d9;
 }
 

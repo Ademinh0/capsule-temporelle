@@ -1,5 +1,5 @@
 // SMACSS Layout : zone du haut
-@use "../variables" as *;
+@use "../base/variables" as *;
 
 // ----- En-tête : logo au-dessus du menu sur mobile, côte à côte ensuite -----
 .header {

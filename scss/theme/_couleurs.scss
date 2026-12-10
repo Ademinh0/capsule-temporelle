@@ -1,4 +1,4 @@
-@use "../variables" as *;
+@use "../base/variables" as *;
 
 .carte_souvenir,
 .carte_scellee_souvenir,
@@ -7,12 +7,15 @@
 
 .carte_objectif,
 .carte_scellee_objectif,
-.choix_objectif { --theme: #{$objectif}; }
+.choix_objectif,
+.detail_objectif { --theme: #{$objectif}; }
 
 .carte_humour,
 .carte_scellee_humour,
-.choix_humour { --theme: #{$humour}; }
+.choix_humour,
+.detail_humour { --theme: #{$humour}; }
 
 .carte_defi,
 .carte_scellee_defi,
-.choix_defi { --theme: #{$defi}; }
+.choix_defi,
+.detail_defi { --theme: #{$defi}; }

@@ -1,5 +1,5 @@
 // SMACSS State : capsules scellées
-@use "../variables" as *;
+@use "../base/variables" as *;
 
 // capsules scellées : fond sombre, le message n'est pas affiché
 .grille .carte_scellee_souvenir,

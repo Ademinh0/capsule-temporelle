@@ -1,0 +1,10 @@
+{
+    "name": "madem/capsule-temporelle",
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        },
+        "files": ["app/Helper/fonction.php"]
+    }
+}

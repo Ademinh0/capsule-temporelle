@@ -1,5 +1,5 @@
 // SMACSS Layout : placement des champs
-@use "../variables" as *;
+@use "../base/variables" as *;
 
 // formulaire : deux champs côte à côte à partir de la tablette
 .ligne {

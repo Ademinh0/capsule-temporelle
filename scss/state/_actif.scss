@@ -1,5 +1,5 @@
-// SMACSS State : page sur laquelle on est
-// souligne la page sur laquelle on est
+
+@use "../base/variables" as *;
 .header .actif {
   text-decoration: underline;
 }
