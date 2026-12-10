@@ -1,6 +1,6 @@
     <section class="accueil">
       <div class="conteneur">
-        <h1>Écris aujourd'hui, ouvre demain</h1>
+        <h1>Écris aujourd'hui, ouvre plus tard </h1>
         <p>Rédige un message pour quelqu'un, choisis la date à laquelle il pourra le lire, et scelle-le. Jusque-là, la capsule reste fermée : seul le temps qui reste est visible.</p>
         <a class="bouton" href="index.php?page=creer">Sceller ma capsule</a>
         <a class="bouton vide" href="index.php?page=mur">Voir le mur</a>

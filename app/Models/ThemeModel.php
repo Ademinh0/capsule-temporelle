@@ -13,7 +13,7 @@ class ThemeModel
         return $pdo->query($sql)->fetchAll();
     }
 
-    // Un thème, ou false s'il n'existe pas.
+    // false si l'id du thème  n'existe pas 
     public function findById(int $idTheme)
     {
         $pdo = Database::getInstance()->getConnexion();

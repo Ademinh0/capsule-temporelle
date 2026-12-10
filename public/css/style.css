@@ -396,7 +396,10 @@ form fieldset {
   background: #fff;
 }
 
-.header .actif {
+body:has(.accueil) .header .lien_accueil,
+body:has(.filtres) .header .lien_mur,
+body:has(.retour) .header .lien_mur,
+body:has(.creation) .header .lien_creer {
   text-decoration: underline;
 }
 

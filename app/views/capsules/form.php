@@ -1,4 +1,4 @@
-    <section>
+    <section class="creation">
       <div class="conteneur">
         <h1>Sceller une capsule</h1>
         <p>Écris ton message, choisis son destinataire et la date à laquelle il pourra être lu.</p>

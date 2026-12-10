@@ -1,5 +1,11 @@
 
 @use "../base/variables" as *;
-.header .actif {
+
+// le lien de la page affichée est souligné.
+// :has() regarde ce que contient la page, par exemple "le body qui contient .accueil"
+body:has(.accueil) .header .lien_accueil,
+body:has(.filtres) .header .lien_mur,
+body:has(.retour) .header .lien_mur,
+body:has(.creation) .header .lien_creer {
   text-decoration: underline;
 }

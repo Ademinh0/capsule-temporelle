@@ -5,6 +5,8 @@ class AccueilController
 {
     public function index(): void
     {
-        render('accueil', ['title' => 'La Capsule temporelle']);
+        render('accueil', 
+        ['title' => 'La Capsule temporelle'
+        ]);
     }
 }

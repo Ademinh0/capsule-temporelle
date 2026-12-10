@@ -31,10 +31,10 @@ function classeTheme(string $nom): string
     };
 }
 
-// temps lisible : "dans 1 an", "dans 3 mois", "dans 12 jours"
+// dans combien de temps on peut voir le message " dans X jours "
 function tempsRestant(string $dateOuverture): string
 {
-    // différence entre midi le jour d'ouverture et aujourd'hui à minuit (midi évite de perdre un jour au changement d'heure)
+    // la différence entre 12h00 et minuit pile   pour éviter des beugs pour l'ouverture du message.
     $secondes = strtotime($dateOuverture . ' 12:00') - strtotime(date('Y-m-d'));
     $jours = (int) ($secondes / 86400); // 86400 secondes dans une journée
 

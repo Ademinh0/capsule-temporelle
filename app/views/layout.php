@@ -1,11 +1,9 @@
-<?php $page = $_GET['page'] ?? 'accueil'; // pour souligner le lien de la page en cours ?>
 <!DOCTYPE html>
 <html lang="fr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title><?= htmlspecialchars($title) ?></title>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap">
+  <title><?= $title?></title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -13,13 +11,13 @@
     <div class="conteneur">
       <a class="logo" href="index.php">
         Capsule temporelle
-        <span>Écris aujourd'hui, ouvre demain</span>
+        <span>Écris aujourd'hui, ouvre plus tard</span>
       </a>
-      <nav aria-label="Navigation principale">
+      <nav>
         <ul>
-          <li><a href="index.php" class="<?= $page === 'accueil' ? 'actif' : '' ?>">Accueil</a></li>
-          <li><a href="index.php?page=mur" class="<?= $page === 'mur' || $page === 'detail' ? 'actif' : '' ?>">Le mur</a></li>
-          <li><a href="index.php?page=creer" class="bouton_blanc <?= $page === 'creer' ? 'actif' : '' ?>">Sceller une capsule</a></li>
+          <li><a href="index.php" class="lien_accueil">Accueil</a></li>
+          <li><a href="index.php?page=mur" class="lien_mur">Le mur</a></li>
+          <li><a href="index.php?page=creer" class="bouton_blanc lien_creer">Sceller une capsule</a></li>
         </ul>
       </nav>
     </div>

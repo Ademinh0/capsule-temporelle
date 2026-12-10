@@ -4,8 +4,8 @@ use PDO;
 
 class CapsuleModel
 {
-    // Récupère toutes les capsules d'un destinataire.
-    // Grâce aux % autour du mot, une recherche vide affiche tout le monde.
+    // récupère toutes les capsules d'un destinataire.
+    // une recherche vide affiche tout le monde grace à % autours du mot .
     public function findAll(string $destinataire = ''): array
     {
         $pdo = Database::getInstance()->getConnexion();
@@ -24,7 +24,7 @@ class CapsuleModel
         return $stmt->fetchAll();
     }
 
-    // Les capsules ouvertes : la date d'ouverture est aujourd'hui ou avant.
+    // Les capsules ouvertes la date d'ouverture est aujourd'hui ou avant.
     public function findOuvertes(string $destinataire = ''): array
     {
         $pdo = Database::getInstance()->getConnexion();

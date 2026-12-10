@@ -5,8 +5,6 @@ require __DIR__ . '/../vendor/autoload.php';
 use App\Controllers\AccueilController;
 use App\Controllers\CapsuleController;
 
-date_default_timezone_set('Europe/Paris'); // sinon PHP est à l'heure UTC et "aujourd'hui" peut être faux la nuit
-
 $accueilController = new AccueilController();
 $capsuleController = new CapsuleController();
 

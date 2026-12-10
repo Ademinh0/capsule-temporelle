@@ -20,16 +20,16 @@ class Database
 
         $dsn = "mysql:host=$host;dbname=$dbname;charset=$charset;port=$port";
         $this->connexion = new PDO($dsn, $user, $pass, [
-            PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
-            PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC
+        PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
+        PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC
         ]);
     }
 
-    // le singleton permet de récupérer toujours la même connexion
+    // on récupere toujours la meme connexion 
     public static function getInstance(): Database
     {
         if (self::$instance === null) {
-            self::$instance = new self();
+        self::$instance = new self();
         }
         return self::$instance;
     }

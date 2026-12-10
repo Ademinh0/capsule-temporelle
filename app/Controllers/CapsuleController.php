@@ -37,7 +37,7 @@ class CapsuleController
     // Une seule capsule.
     public function show(): void
     {
-        $idCapsule = (int) ($_GET['id'] ?? 0);
+        $idCapsule =($_GET['id'] ?? 0);
 
         $capsuleModel = new CapsuleModel();
         $capsule = $capsuleModel->findById($idCapsule);
@@ -56,7 +56,7 @@ class CapsuleController
         }
     }
 
-    // Affiche le formulaire et enregistre la capsule.
+    // on affiche le formulaire et enregistre la capsule.
     public function create(): void
     {
         $themeModel = new ThemeModel();
@@ -64,12 +64,12 @@ class CapsuleController
 
         $erreur = '';
 
-        // on récupère le formulaire (chaîne vide s'il n'a pas été envoyé)
-        $titre = trim($_POST['titre'] ?? '');
-        $message = trim($_POST['message'] ?? '');
-        $auteur = trim($_POST['auteur'] ?? '');
-        $destinataire = trim($_POST['destinataire'] ?? '');
-        $idTheme = (int) ($_POST['id_theme'] ?? 0);
+        // on récupère le formulaire
+        $titre = $_POST['titre'] ?? '';
+        $message = $_POST['message'] ?? '';
+        $auteur = $_POST['auteur'] ?? '';
+        $destinataire = $_POST['destinataire'] ?? '';
+        $idTheme = $_POST['id_theme'] ?? 0;
         $dateCreationInput = $_POST['date_creation'] ?? date('Y-m-d'); // aujourd'hui par défaut
         $dateInput = $_POST['date_ouverture'] ?? '';
 
@@ -93,12 +93,13 @@ class CapsuleController
                 $capsuleModel = new CapsuleModel();
                 $idCapsule = $capsuleModel->create($titre, $message, $auteur, $destinataire, $dateCreationInput, $dateInput, $idTheme);
 
-                // redirection : recharger la page ne crée pas la capsule deux fois
-                header('Location: index.php?page=detail&id=' . $idCapsule);
-                exit;
+            
+            header('Location: index.php?page=detail&id=' . $idCapsule);
+            exit;
             }
         }
 
+        // on charge les infos du formulaire dans la vue 
         render(
             'capsules/form',
             [
