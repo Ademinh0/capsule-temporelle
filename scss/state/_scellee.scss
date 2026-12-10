@@ -1,0 +1,13 @@
+// SMACSS State : capsules scellées
+@use "../variables" as *;
+
+// capsules scellées : fond sombre, le message n'est pas affiché
+.grille .carte_scellee_souvenir,
+.grille .carte_scellee_objectif,
+.grille .carte_scellee_humour,
+.grille .carte_scellee_defi {
+  background: $sombre;
+  border-color: $sombre;
+  border-left-color: var(--theme);
+  color: $blanc;
+}

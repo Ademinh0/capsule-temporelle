@@ -1,0 +1,11 @@
+// SMACSS Layout : placement des champs
+@use "../variables" as *;
+
+// formulaire : deux champs côte à côte à partir de la tablette
+.ligne {
+  @media (min-width: $tablette) {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: $espace-m;
+  }
+}

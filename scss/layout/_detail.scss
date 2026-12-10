@@ -1,0 +1,8 @@
+// SMACSS Layout : pages détail
+@use "../variables" as *;
+
+// largeur des pages capsule-scellee.html et capsule-ouverte.html
+.detail_souvenir {
+  max-width: $largeur-detail;
+  padding-bottom: $espace-xl;
+}

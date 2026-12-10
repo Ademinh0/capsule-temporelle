@@ -1,0 +1,40 @@
+// SMACSS Base : balises du formulaire
+@use "../variables" as *;
+
+// ----- Formulaire -----
+form {
+  max-width: $largeur-texte;
+  padding: $espace-m;
+  border: $cadre;
+  background: $blanc;
+
+  label,
+  legend {
+    display: block;
+    margin-bottom: $espace-xs;
+    font-weight: $gras;
+  }
+
+  input[type="text"],
+  input[type="date"],
+  textarea {
+    width: 100%;
+    padding: $espace-s;
+    border: $cadre-champ;
+    font: inherit;
+  }
+
+  textarea {
+    min-height: $hauteur-message;
+  }
+
+  input[readonly] {
+    background: $fond-bloque;
+  }
+
+  fieldset {
+    margin: 0 0 $espace-m;
+    padding: 0;
+    border: 0;
+  }
+}

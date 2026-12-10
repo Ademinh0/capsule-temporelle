@@ -1,0 +1,28 @@
+// SMACSS Module : blocs de la page d'accueil
+@use "../variables" as *;
+
+// ----- Accueil -----
+.accueil {
+  border-bottom: $cadre;
+  background: $blanc;
+
+  h1 {
+    font-size: $taille-accueil;
+  }
+
+  p {
+    max-width: $largeur-texte;
+  }
+
+  .bouton {
+    margin: 0 $espace-s $espace-s 0;
+  }
+}
+
+.etapes {
+  li {
+    padding: $espace-m;
+    border: $cadre;
+    background: $blanc;
+  }
+}

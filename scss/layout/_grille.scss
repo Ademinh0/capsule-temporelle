@@ -1,0 +1,29 @@
+// SMACSS Layout : grilles des étapes et des capsules
+@use "../variables" as *;
+
+// grilles : les 3 étapes (accueil) et les capsules (mur)
+.etapes,
+.grille {
+  display: grid;
+  gap: $espace-m;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.etapes {
+  @media (min-width: $tablette) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+// mur : 1 colonne sur mobile, 2 sur tablette, 3 sur ordinateur
+.grille {
+  @media (min-width: $tablette) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (min-width: $ordinateur) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

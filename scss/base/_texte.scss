@@ -1,0 +1,42 @@
+@use "../variables" as *;
+
+h1,
+h2,
+h3 {
+  margin: 0 0 $espace-s;
+  line-height: $interligne-titre;
+}
+
+h1 {
+  font-size: $taille-h1;
+}
+
+h2 {
+  font-size: $taille-h2;
+}
+
+h3 {
+  font-size: $taille-h3;
+}
+
+p {
+  margin: 0 0 $espace-m;
+}
+
+a {
+  color: $principal;
+}
+
+section {
+  padding: $espace-xl 0;
+}
+
+// le message d'une capsule (sur le mur et sur la page ouverte)
+blockquote {
+  margin: 0 0 $espace-m;
+  font-style: italic;
+
+  p {
+    margin: 0;
+  }
+}

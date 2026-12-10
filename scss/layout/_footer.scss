@@ -1,0 +1,21 @@
+// SMACSS Layout : zone du bas
+@use "../variables" as *;
+
+// ----- Pied de page -----
+.footer {
+  margin-top: $espace-xl;
+  padding-top: $espace-xl;
+  border-top: $trait-accent;
+  background: $principal;
+  color: $blanc;
+  font-size: $taille-petit;
+
+  .conteneur_colonnes {
+    display: grid;
+    gap: $espace-l;
+
+    @media (min-width: $tablette) {
+      grid-template-columns: 2fr 1fr 1fr;
+    }
+  }
+}

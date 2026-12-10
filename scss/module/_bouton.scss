@@ -1,0 +1,28 @@
+// SMACSS Module : les boutons
+@use "../variables" as *;
+
+// ----- Bouton -----
+.bouton,
+.bouton_blanc {
+  display: inline-block;
+  padding: $padding-bouton;
+  border: $cadre-bouton;
+  border-radius: $arrondi;
+  background: $principal;
+  color: $blanc;
+  font: inherit;
+  font-weight: $demi-gras;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.bouton.vide {
+  background: transparent;
+  color: $principal;
+}
+
+.bouton_blanc {
+  border-color: $blanc;
+  background: $blanc;
+  color: $principal;
+}

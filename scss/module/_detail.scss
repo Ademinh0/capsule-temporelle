@@ -1,0 +1,49 @@
+// SMACSS Module : blocs des pages détail
+@use "../variables" as *;
+
+// ----- Pages détail -----
+.retour {
+  display: inline-block;
+  margin: $espace-m 0;
+}
+
+.infos {
+  display: grid;
+  gap: $espace-s $espace-xl;
+  margin: $espace-m 0;
+  padding: $espace-m;
+  border: $cadre;
+  background: $blanc;
+
+  @media (min-width: $tablette) {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  dt {
+    font-size: $taille-micro;
+  }
+
+  dd {
+    margin: 0;
+    font-weight: $gras;
+  }
+}
+
+// bloc d'une capsule scellée (page détail)
+.coffre {
+  padding: $espace-m;
+  background: $sombre;
+  color: $blanc;
+
+  p:last-child {
+    margin: 0;
+  }
+}
+
+// bloc d'une capsule ouverte : bord gauche de la couleur du thème
+.lettre {
+  padding: $espace-m;
+  border: $cadre;
+  border-left: $barre-theme;
+  background: $blanc;
+}

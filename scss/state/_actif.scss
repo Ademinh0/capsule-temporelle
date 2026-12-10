@@ -1,0 +1,5 @@
+// SMACSS State : page sur laquelle on est
+// souligne la page sur laquelle on est
+.header .actif {
+  text-decoration: underline;
+}

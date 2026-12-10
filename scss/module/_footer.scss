@@ -1,0 +1,34 @@
+// SMACSS Module : textes du pied de page
+@use "../variables" as *;
+
+// ----- Contenu du pied de page -----
+.footer {
+  p {
+    margin: 0 0 $espace-s;
+  }
+
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    margin-bottom: $espace-xs;
+  }
+
+  a {
+    color: $blanc;
+  }
+
+  .titre {
+    font-weight: $demi-gras;
+    color: $accent;
+  }
+
+  .copyright {
+    padding: $espace-m 0;
+    border-top: $trait-bas;
+    font-size: $taille-micro;
+  }
+}

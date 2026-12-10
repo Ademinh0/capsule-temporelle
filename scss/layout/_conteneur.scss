@@ -1,0 +1,10 @@
+// SMACSS Layout : largeur du contenu
+@use "../variables" as *;
+
+// centre le contenu et limite sa largeur
+.conteneur,
+.conteneur_colonnes {
+  max-width: $largeur-page;
+  margin: 0 auto;
+  padding: 0 $espace-m;
+}

@@ -1,0 +1,18 @@
+@use "../variables" as *;
+
+.carte_souvenir,
+.carte_scellee_souvenir,
+.choix_souvenir,
+.detail_souvenir { --theme: #{$souvenir}; }
+
+.carte_objectif,
+.carte_scellee_objectif,
+.choix_objectif { --theme: #{$objectif}; }
+
+.carte_humour,
+.carte_scellee_humour,
+.choix_humour { --theme: #{$humour}; }
+
+.carte_defi,
+.carte_scellee_defi,
+.choix_defi { --theme: #{$defi}; }

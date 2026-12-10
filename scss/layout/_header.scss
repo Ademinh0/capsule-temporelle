@@ -1,0 +1,22 @@
+// SMACSS Layout : zone du haut
+@use "../variables" as *;
+
+// ----- En-tête : logo au-dessus du menu sur mobile, côte à côte ensuite -----
+.header {
+  padding: $espace-m 0;
+  border-bottom: $trait-accent;
+  background: $principal;
+  color: $blanc;
+
+  .conteneur {
+    display: flex;
+    flex-direction: column;
+    gap: $espace-m;
+
+    @media (min-width: $tablette) {
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+    }
+  }
+}

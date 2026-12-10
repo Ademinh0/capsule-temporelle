@@ -1,0 +1,41 @@
+// SMACSS Module : menu et logo
+@use "../variables" as *;
+
+// ----- Menu et logo du header -----
+.header {
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: $espace-m;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  a {
+    color: $blanc;
+    text-decoration: none;
+  }
+
+  // à redire ici, sinon le blanc des liens du header passe devant
+  .bouton_blanc {
+    padding: $padding-bouton-menu;
+    color: $principal;
+  }
+
+  .logo {
+    display: flex;
+    flex-direction: column;
+    font-size: $taille-logo;
+    font-weight: $demi-gras;
+    line-height: $interligne-titre;
+
+    // le slogan sous le nom du site
+    span {
+      font-size: $taille-micro;
+      font-weight: $normal;
+      color: $accent;
+    }
+  }
+}

@@ -1,0 +1,21 @@
+@use "../variables" as *;
+
+* {
+  box-sizing: border-box;
+}
+
+// flex en colonne pour que le pied de page reste en bas
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+  font-family: $police;
+  line-height: $interligne;
+  color: $texte;
+  background: $fond;
+}
+
+main {
+  flex: 1;
+}

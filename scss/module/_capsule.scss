@@ -1,0 +1,62 @@
+// SMACSS Module : étiquettes et cartes des capsules
+@use "../variables" as *;
+
+// ----- Étiquettes "Scellée / Ouverte" et nom du thème -----
+.statut {
+  font-size: $taille-micro;
+  font-weight: $gras;
+  text-transform: uppercase;
+}
+
+.theme {
+  display: inline-block;
+  padding: $padding-etiquette;
+  border-radius: $arrondi-petit;
+  background: var(--theme);
+  color: $blanc;
+  font-size: $taille-mini;
+}
+
+// ----- Carte d'une capsule (chaque <article> du mur) -----
+.grille article {
+  padding: $espace-m;
+  border: $cadre;
+  border-left: $barre-theme;
+  background: $blanc;
+
+  .haut {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: $espace-s;
+  }
+
+  h2 {
+    font-size: $taille-h3;
+
+    a {
+      color: inherit;
+    }
+  }
+
+  dl {
+    display: flex;
+    gap: $espace-xl;
+    margin: 0 0 $espace-m;
+  }
+
+  dt {
+    font-size: $taille-micro;
+  }
+
+  dd {
+    margin: 0;
+    font-weight: $gras;
+  }
+
+  // la ligne "Ouverture dans ... jours"
+  > p {
+    margin: 0;
+    font-size: $taille-petit;
+  }
+}

@@ -1,20 +1,64 @@
-$color-text: #222;
-$color-bg: #f4f4f4;
-$color-main: #2b2d42;
-$color-border: #ccc;
-$color-sealed: #3a3a3a;
-$color-accent: #f2b84b;
+//couleurs 
+$texte: #222;
+$fond: #f4f4f4;
+$principal: #2b2d42;
+$accent: #f2b84b;
+$sombre: #3a3a3a;
+$blanc: #fff;
+$bordure: #ccc;
+$bordure-champ: #888;
+$fond-bloque: #eee;
 
-$font: "Poppins", Arial, Helvetica, sans-serif;
-$radius: 8px;
+//Couleurs des thèmes
+$souvenir: #b45309;
+$objectif: #15803d;
+$humour: #be185d;
+$defi: #6d28d9;
 
-// une couleur par thème d'une capsule
-$themes: (
-  souvenir: #b45309,
-  objectif: #15803d,
-  humour: #be185d,
-  defi: #6d28d9,
-);
+// typo 
+$police: "Poppins", Arial, Helvetica, sans-serif;
+$interligne: 1.5;
+$interligne-titre: 1.2;
+$normal: 400;
+$demi-gras: 600;
+$gras: bold;
 
-$tablet: 768px;
-$desktop: 1024px;
+//taille typo 
+$taille-accueil: 2.2rem;
+$taille-h1: 2rem;
+$taille-h2: 1.5rem;
+$taille-logo: 1.25rem;
+$taille-h3: 1.2rem;
+$taille-petit: 0.9rem;
+$taille-mini: 0.85rem;
+$taille-micro: 0.8rem;
+
+//espacement 
+$espace-xs: 0.25rem;
+$espace-s: 0.5rem;
+$espace-m: 1rem;
+$espace-l: 1.5rem;
+$espace-xl: 2rem;
+$padding-bouton: 0.6rem 1.2rem;
+$padding-bouton-menu: 0.4rem $espace-m;
+$padding-etiquette: 0.1rem 0.6rem;
+
+//Bordures
+$arrondi: 8px;
+$arrondi-petit: 4px;
+$cadre: 1px solid $bordure;
+$cadre-champ: 1px solid $bordure-champ;
+$cadre-bouton: 2px solid $principal;
+$trait-accent: 4px solid $accent;
+$barre-theme: 6px solid var(--theme);
+$trait-bas: 1px solid rgba($blanc, 0.25);
+
+//Largeurs et hauteurs
+$largeur-page: 70rem;
+$largeur-detail: 45rem;
+$largeur-texte: 40rem;
+$hauteur-message: 8rem;
+
+//responsive 
+$tablette: 768px;
+$ordinateur: 1024px;

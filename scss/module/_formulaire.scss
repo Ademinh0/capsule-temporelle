@@ -1,0 +1,27 @@
+// SMACSS Module : champs et boutons radio
+@use "../variables" as *;
+
+// ----- Formulaire -----
+.champ {
+  margin-bottom: $espace-m;
+}
+
+.aide {
+  margin: $espace-xs 0 0;
+  font-size: $taille-mini;
+}
+
+// boutons radio des thèmes, sur la même ligne
+.choix_souvenir,
+.choix_objectif,
+.choix_humour,
+.choix_defi {
+  display: inline-block;
+  margin-right: $espace-m;
+
+  label {
+    display: inline;
+    margin-left: $espace-xs;
+    color: var(--theme);
+  }
+}
