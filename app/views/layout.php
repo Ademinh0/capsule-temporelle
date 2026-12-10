@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title><?= $title?></title>
+  <title><?= htmlspecialchars($title) ?></title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -24,7 +24,7 @@
   </header>
 
   <main>
-    <?= $contenu ?>
+    <?= htmlspecialchars($contenu) ?>
   </main>
 
   <footer class="footer">

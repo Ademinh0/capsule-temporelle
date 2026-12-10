@@ -37,7 +37,7 @@ class CapsuleController
     // Une seule capsule.
     public function show(): void
     {
-        $idCapsule =($_GET['id'] ?? 0);
+        $idCapsule = (int) ($_GET['id'] ?? 0); // absolument un nombre sinon erreur 404
 
         $capsuleModel = new CapsuleModel();
         $capsule = $capsuleModel->findById($idCapsule);
