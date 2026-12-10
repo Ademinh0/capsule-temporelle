@@ -24,7 +24,7 @@
   </header>
 
   <main>
-    <?= htmlspecialchars($contenu) ?>
+    <?=$contenu ?>
   </main>
 
   <footer class="footer">
